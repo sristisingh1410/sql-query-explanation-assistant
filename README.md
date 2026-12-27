@@ -30,3 +30,6 @@ A web-based application designed to help users understand SQL queries through si
 
 ## Current Development Status
 The frontend and basic SQL analysis features have been implemented. Backend integration, database connectivity, and AI-based SQL explanations are still pending.
+
+## AUTHOR
+SRISTI SINGH
